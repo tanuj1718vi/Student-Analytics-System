@@ -1,0 +1,32 @@
+[
+    {
+        "name": "tanuj",
+        "study": 9,
+        "attendance": 100,
+        "marks": 99
+    },
+    {
+        "name": "dev",
+        "study": 7,
+        "attendance": 80,
+        "marks": 79
+    },
+    {
+        "name": "sumit",
+        "study": 5,
+        "attendance": 60,
+        "marks": 69
+    },
+    {
+        "name": "ganesh",
+        "study": 7,
+        "attendance": 79,
+        "marks": 86
+    },
+    {
+        "name": "harsh",
+        "study": 6,
+        "attendance": 88,
+        "marks": 90
+    }
+]
